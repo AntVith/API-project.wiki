@@ -3,4 +3,4 @@ Welcome to the API-project wiki!
 
 Schema DB-diagram:
 
-![Screen Shot 2022-11-16 at 4 26 28 PM](https://user-images.githubusercontent.com/81838299/202300584-0bb35d25-c35d-4a5e-a3ab-f85f44605d55.png)
+<img width="742" alt="airbnb_dbdiagram" src="https://user-images.githubusercontent.com/81838299/208368539-c698cfb4-7acd-46d8-8035-0bebb4e2732d.png">
